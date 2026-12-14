@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+*.keras
+*.h5
+*.ckpt
+checkpoints/
+logs/
+models/
+jena_climate_2009_2016.csv
+jena_climate_2009_2016.csv.zip*
